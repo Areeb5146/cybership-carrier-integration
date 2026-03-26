@@ -1,0 +1,32 @@
+{
+  "name": "cybership-carrier-integration",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "tsc",
+    "demo": "ts-node src/demo.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "dotenv": "^17.3.1",
+    "typescript": "^5.9.3",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/axios-mock-adapter": "^1.9.0",
+    "@types/jest": "^30.0.0",
+    "@types/nock": "^10.0.3",
+    "@types/node": "^25.5.0",
+    "axios-mock-adapter": "^2.1.0",
+    "jest": "^30.3.0",
+    "nock": "^14.0.11",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2"
+  }
+}
